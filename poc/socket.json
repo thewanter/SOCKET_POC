@@ -1,0 +1,9 @@
+{
+  "defaults": {
+    "manifest": {
+      "bazel": {
+        "bin": "./bazel-wrapper.sh"
+      }
+    }
+  }
+}
